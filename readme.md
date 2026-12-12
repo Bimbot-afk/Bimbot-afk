@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="left">Heyy! my name is Emanuel<br>and I really like to code :D</h2>
+<h2 data-importer="text" align="left">Heyy! my name is Emanuel C:<br>and I really like to code :D</h2>
 
 ###
 
